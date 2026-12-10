@@ -1,0 +1,21 @@
+# Environnement virtuel Python
+.venv/
+venv/
+env/
+
+# MLflow tracking & artifacts
+mlruns/
+mlflow.db
+mlflow.db-*
+mlartifacts/
+
+# Python cache & fichiers temporaires
+__pycache__/
+*.py[cod]
+*$py.class
+*.tmp
+*.bak
+*.swp
+*.log
+.DS_Store
+Thumbs.db
