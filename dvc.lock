@@ -1,0 +1,29 @@
+schema: '2.0'
+stages:
+  train:
+    cmd: python src/train.py
+    deps:
+    - path: data/raw/house_prices.csv
+      hash: md5
+      md5: 06c6e5112bb666f04143c96a8fe5339a
+      size: 19690
+    - path: src/train.py
+      hash: md5
+      md5: 1f671c77e241452638b474f8a4941453
+      size: 7469
+    params:
+      params.yaml:
+        max_depth: 8
+        model_type: random_forest
+        n_estimators: 100
+        random_state: 42
+        test_size: 0.2
+    outs:
+    - path: metrics/metrics.json
+      hash: md5
+      md5: 94896d79f8fe59f68f16f87a983c11c0
+      size: 217
+    - path: models/model.joblib
+      hash: md5
+      md5: 6b3e0b49c5af9fdaf0c0a1b1fc142bae
+      size: 2410211
